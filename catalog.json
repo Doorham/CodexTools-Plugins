@@ -30,7 +30,7 @@
       "icon": "↗",
       "iconImage": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiB2aWV3Qm94PSIwIDAgMTAwIDEwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIj4KICA8dGl0bGUgaWQ9InRpdGxlIj7lm73lhoXnvZHnq5nnm7Tov548L3RpdGxlPgogIDxkZWZzPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJiYWNrZ3JvdW5kIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzI0Qjk5MSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwRDdEODAiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiByeD0iMjMiIGZpbGw9InVybCgjYmFja2dyb3VuZCkiLz4KICA8Y2lyY2xlIGN4PSI0NyIgY3k9IjQ4IiByPSIyNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSI1LjUiLz4KICA8cGF0aCBkPSJNMjMgNDhoNDhNNDcgMjJjLTE0IDEzLTE0IDM5IDAgNTJNNDcgMjJjOSA5IDEyIDIxIDEwIDMzIiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjUuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTU5IDY4aDIzbS05LTkgOSA5LTkgOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPC9zdmc+Cg==",
       "accent": "#f59e0b",
-      "moduleVersion": "1.2.20",
+      "moduleVersion": "1.2.23",
       "developers": [
         "Doorham",
         "Althy",
@@ -41,9 +41,9 @@
         "DeepSeek Harness"
       ],
       "minimumToolboxVersion": "0.32.20",
-      "package": "packages/cn-proxy-bypass/1.2.20.zip",
-      "bytes": 15696,
-      "sha256": "9c3375e472a276dc39a9751df96fde45b41775a92c6f1af09730c0fd72ae1c74"
+      "package": "packages/cn-proxy-bypass/1.2.23.zip",
+      "bytes": 19670,
+      "sha256": "e758e8a9d5ebc65e186950470155d4f1d1983b369840a63a4d1bd03a0d5eba87"
     },
     {
       "id": "codex-answer-chime",
@@ -74,16 +74,16 @@
       "icon": "+",
       "iconImage": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiB2aWV3Qm94PSIwIDAgMTAwIDEwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIj4KICA8dGl0bGUgaWQ9InRpdGxlIj5Db2RleCDnjq/looPooaXlhag8L3RpdGxlPgogIDxkZWZzPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJiYWNrZ3JvdW5kIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzQzQTVFRiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMzODY3REIiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiByeD0iMjMiIGZpbGw9InVybCgjYmFja2dyb3VuZCkiLz4KICA8cGF0aCBkPSJNMjQgMzQgNDggMjEgNzIgMzQgNDggNDhaIE0yNCAzNHYyOWwyNCAxNVY0OCBNNzIgMzR2MTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iNi41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cGF0aCBkPSJNNjUgNjVoMjBNNzUgNTV2MjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iNi41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPC9zdmc+Cg==",
       "accent": "#3b82f6",
-      "moduleVersion": "1.5.13",
+      "moduleVersion": "1.5.14",
       "developers": [
         "Althy",
         "Doorham",
         "DRHW"
       ],
       "minimumToolboxVersion": "0.32.20",
-      "package": "packages/codex-environment-helper/1.5.13.zip",
-      "bytes": 480443,
-      "sha256": "b0054776023b82a8daa983fba63385dd04697971b23af0c163c44226eeb01a68"
+      "package": "packages/codex-environment-helper/1.5.14.zip",
+      "bytes": 484980,
+      "sha256": "a1d8a692342cce4332b9383e56303674940c7e6f7d78b2abc1f4ddc624ed0858"
     },
     {
       "id": "codex-system-proxy",
@@ -129,26 +129,26 @@
       "icon": "✓",
       "iconImage": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiB2aWV3Qm94PSIwIDAgMTAwIDEwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIj4KICA8dGl0bGUgaWQ9InRpdGxlIj7ova/ku7blronoo4Xmo4Dmn6U8L3RpdGxlPgogIDxkZWZzPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJiYWNrZ3JvdW5kIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzYyQjY2QyIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMyMzhGODMiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiByeD0iMjMiIGZpbGw9InVybCgjYmFja2dyb3VuZCkiLz4KICA8cGF0aCBkPSJtMjIgMzEgNSA1IDEwLTEyIE00OCAzMGgyOSBtLTU1IDIxIDUgNSAxMC0xMiBNNDggNTBoMjkgbS01NSAyMSA1IDUgMTAtMTIgTTQ4IDcwaDI5IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjYuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+Cjwvc3ZnPgo=",
       "accent": "#22c55e",
-      "moduleVersion": "1.5.13",
+      "moduleVersion": "1.5.14",
       "developers": [
         "Althy",
         "Doorham",
         "DRHW"
       ],
       "minimumToolboxVersion": "0.32.20",
-      "package": "packages/software-environment-checker/1.5.13.zip",
-      "bytes": 480440,
-      "sha256": "b6cfa724306d07ed6745821ad72e215d1172461f1c9f1e89633e1a5e7a2532a8"
+      "package": "packages/software-environment-checker/1.5.14.zip",
+      "bytes": 484976,
+      "sha256": "060166d8ca1bb194d9992639ea1edbe60f5519c4fbb191e6b3b4148784600308"
     },
     {
       "id": "updream-bridge",
       "name": "UpdreamBridge 图片与视频",
-      "description": "生图新增画境 2.6 专业版和极速版，支持 1K／2K／4K、最多 16 张参考图及透明背景。兼容原有图片和视频模型。",
+      "description": "画境 2.6 专业版与极速版，支持最多 16 张参考图。按系列名自动选择已接入的最新版；保留香蕉 Pro 和指定旧版。",
       "category": "图像工具",
       "icon": "▧",
       "iconImage": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiB2aWV3Qm94PSIwIDAgMTAwIDEwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIj4KICA8dGl0bGUgaWQ9InRpdGxlIj5VcGRyZWFtQnJpZGdlIOWbvueJh+eUn+aIkDwvdGl0bGU+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJhY2tncm91bmQiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjRTU2RUFEIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0I3NDI5MSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMDAiIHJ4PSIyMyIgZmlsbD0idXJsKCNiYWNrZ3JvdW5kKSIvPgogIDxyZWN0IHg9IjIwIiB5PSIyNSIgd2lkdGg9IjYwIiBoZWlnaHQ9IjUyIiByeD0iMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iNi41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8Y2lyY2xlIGN4PSIzNyIgY3k9IjQyIiByPSI2IiBmaWxsPSJ3aGl0ZSIvPgogIDxwYXRoIGQ9Im0yMiA2NyAxNy0xMyAxMyAxMCAxMi0xOCAxNSAyMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSI2LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L3N2Zz4K",
       "accent": "#4653dd",
-      "moduleVersion": "1.5.2",
+      "moduleVersion": "1.5.3",
       "developers": [
         "Doorham",
         "Althy",
@@ -156,9 +156,9 @@
         "Codex"
       ],
       "minimumToolboxVersion": "0.32.30",
-      "package": "packages/updream-bridge/1.5.2.zip",
-      "sha256": "a3bae4ba56dbefdd0900edb1e04ed3971081b6af03233a08788e3a811502f353",
-      "bytes": 11579964
+      "package": "packages/updream-bridge/1.5.3.zip",
+      "sha256": "f3bde8f5a4da56b28bb70adb9288e5ea707ea61cfcb53f0d2b7608029247f38d",
+      "bytes": 11578902
     },
     {
       "id": "updream-clipboard-cleaner",

@@ -2,21 +2,21 @@
 
 Codex 工具箱安装版的公共插件库。维护署名：Codex、Althy。
 
-工具箱安装或更新：[CodexTools 0.32.30 Setup](https://github.com/Doorham/CodexPlugins/releases/tag/toolbox-v0.32.30)。UDB 最新为1.5.2，已使用工具箱0.32.30或更新版本时只更新插件；更早版本需先完成一次架构迁移。
+工具箱安装或更新：[CodexTools 0.32.30 Setup](https://github.com/Doorham/CodexPlugins/releases/tag/toolbox-v0.32.30)。UDB 最新为1.5.3，已使用工具箱0.32.30或更新版本时只更新插件；更早版本需先完成一次架构迁移。
 
 
-使用[当前正式安装版工具箱](https://github.com/Doorham/CodexPlugins/releases/latest)。UDB 1.5.2最低需要工具箱0.32.30，已满足时无需更新本体；各插件最低版本以目录条目为准。打开“插件中心”即可自动下载、解压并安装插件；“本机 → 更新插件”检查已安装插件，通常不必手动处理本页ZIP。无需安装Git、配置Python或登录GitHub，网络需能访问raw.githubusercontent.com。
+使用[当前正式安装版工具箱](https://github.com/Doorham/CodexPlugins/releases/latest)。UDB 1.5.3最低需要工具箱0.32.30，已满足时无需更新本体；各插件最低版本以目录条目为准。打开“插件中心”即可自动下载、解压并安装插件；“本机 → 更新插件”检查已安装插件，通常不必手动处理本页ZIP。无需安装Git、配置Python或登录GitHub，网络需能访问raw.githubusercontent.com。
 
 | 插件 | 版本 | 下载 |
 | --- | --- | --- |
 | Arctis Nova 5 电量监控 | 1.0.5 | [ZIP](packages/arctis-nova-5-battery/1.0.5.zip) |
-| 国内网站直连 | 1.2.20 | [ZIP](packages/cn-proxy-bypass/1.2.20.zip) |
+| 国内网站直连 | 1.2.23 | [ZIP](packages/cn-proxy-bypass/1.2.23.zip) |
 | Codex 完成提示音 | 1.2.0 | [ZIP](packages/codex-answer-chime/1.2.0.zip) |
-| Codex 环境补全 | 1.5.13 | [ZIP](packages/codex-environment-helper/1.5.13.zip) |
+| Codex 环境补全 | 1.5.14 | [ZIP](packages/codex-environment-helper/1.5.14.zip) |
 | Codex 对话 timeout 修复 | 1.1.3 | [ZIP](packages/codex-system-proxy/1.1.3.zip) |
 | Everything 路径排除 | 1.7.5 | [ZIP](packages/everything-exclusions/1.7.5.zip) |
-| 软件安装检查 | 1.5.13 | [ZIP](packages/software-environment-checker/1.5.13.zip) |
-| UpdreamBridge 图片与视频 | 1.5.2 | [ZIP](packages/updream-bridge/1.5.2.zip) |
+| 软件安装检查 | 1.5.14 | [ZIP](packages/software-environment-checker/1.5.14.zip) |
+| UpdreamBridge 图片与视频 | 1.5.3 | [ZIP](packages/updream-bridge/1.5.3.zip) |
 | Updream 剪贴板清理 | 1.0.7 | [ZIP](packages/updream-clipboard-cleaner/1.0.7.zip) |
 | 微信语音监听板 | 2.1.1 | [ZIP](packages/wetype-awesun-bridge/2.1.1.zip) |
 
@@ -29,6 +29,14 @@ Codex 工具箱安装版的公共插件库。维护署名：Codex、Althy。
 维护时从独立的公共分发目录按白名单重新生成包，先测试，再原子提交目录及对应包。已有版本包保持不可变；内容变化应先提升插件版本。package-files.json 记录每个原始公开文件的 SHA256；这些是已有发布包的原件，不声称本轮重新构建了所有插件。
 
 自有项目沿用既有 Apache-2.0 许可；环境工具内的 Microsoft Fluent Emoji 许可见各包的 bin/THIRD-PARTY-NOTICES.md。[CodexPlugins](https://github.com/Doorham/CodexPlugins)现为正式安装版下载入口；旧散装源码仅保留在[历史分支](https://github.com/Doorham/CodexPlugins/tree/legacy/scattered-toolbox)，不作为当前安装方式，也不代表当前二进制对应源码。
+
+## 2026-12-04 更新
+
+- [UpdreamBridge 1.5.3](RELEASES/2026-12-04-updream-1.5.3.md)
+- [国内网站直连 1.2.23](RELEASES/2026-12-04-cn-proxy-bypass-1.2.23.md)
+- [Codex 环境补全与软件安装检查 1.5.14](RELEASES/2026-12-04-environment-1.5.14.md)
+
+## 历史发布记录
 
 本次同步与验证范围见 [2026-10-23 发布记录](RELEASES/2026-10-23.md)。
 
