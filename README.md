@@ -2,10 +2,10 @@
 
 Codex 工具箱安装版的公共插件库。维护署名：Codex、Althy。
 
-工具箱安装或更新：[CodexTools 0.32.30 Setup](https://github.com/Doorham/CodexPlugins/releases/tag/toolbox-v0.32.30)。UDB 最新为1.5.0，已使用工具箱0.32.30或更新版本时只更新插件；更早版本需先完成一次架构迁移。
+工具箱安装或更新：[CodexTools 0.32.30 Setup](https://github.com/Doorham/CodexPlugins/releases/tag/toolbox-v0.32.30)。UDB 最新为1.5.2，已使用工具箱0.32.30或更新版本时只更新插件；更早版本需先完成一次架构迁移。
 
 
-使用[当前正式安装版工具箱](https://github.com/Doorham/CodexPlugins/releases/latest)。UDB 1.5.0最低需要工具箱0.32.30，已满足时无需更新本体；各插件最低版本以目录条目为准。打开“插件中心”即可自动下载、解压并安装插件；“本机 → 更新插件”检查已安装插件，通常不必手动处理本页ZIP。无需安装Git、配置Python或登录GitHub，网络需能访问raw.githubusercontent.com。
+使用[当前正式安装版工具箱](https://github.com/Doorham/CodexPlugins/releases/latest)。UDB 1.5.2最低需要工具箱0.32.30，已满足时无需更新本体；各插件最低版本以目录条目为准。打开“插件中心”即可自动下载、解压并安装插件；“本机 → 更新插件”检查已安装插件，通常不必手动处理本页ZIP。无需安装Git、配置Python或登录GitHub，网络需能访问raw.githubusercontent.com。
 
 | 插件 | 版本 | 下载 |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ Codex 工具箱安装版的公共插件库。维护署名：Codex、Althy。
 | Codex 对话 timeout 修复 | 1.1.3 | [ZIP](packages/codex-system-proxy/1.1.3.zip) |
 | Everything 路径排除 | 1.7.5 | [ZIP](packages/everything-exclusions/1.7.5.zip) |
 | 软件安装检查 | 1.5.13 | [ZIP](packages/software-environment-checker/1.5.13.zip) |
-| UpdreamBridge 图片与视频 | 1.5.0 | [ZIP](packages/updream-bridge/1.5.0.zip) |
+| UpdreamBridge 图片与视频 | 1.5.2 | [ZIP](packages/updream-bridge/1.5.2.zip) |
 | Updream 剪贴板清理 | 1.0.7 | [ZIP](packages/updream-clipboard-cleaner/1.0.7.zip) |
 | 微信语音监听板 | 2.1.1 | [ZIP](packages/wetype-awesun-bridge/2.1.1.zip) |
 
