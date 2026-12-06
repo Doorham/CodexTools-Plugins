@@ -197,6 +197,23 @@
       "package": "packages/wetype-awesun-bridge/2.1.1.zip",
       "bytes": 192599,
       "sha256": "13f0e8b713e700b50b19c9241ef5e85c09e3977a000a49d220eed9479acb7b27"
+    },
+    {
+      "id": "codex-skill-center",
+      "name": "Skill 中心",
+      "description": "浏览、安装和更新可用的 Codex Skill。首版提供魔兽世界奥山协助。",
+      "category": "开发环境",
+      "icon": "▤",
+      "iconImage": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiI+CiAgPHRpdGxlPlNraWxsIOS4reW/gzwvdGl0bGU+CiAgPGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJjb3ZlciIgeDE9IjAiIHkxPSIwIiB4Mj0iMTAwIiB5Mj0iMTAwIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMTc4NTY5Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMjU0RDkxIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMDAiIHJ4PSIyMyIgZmlsbD0idXJsKCNjb3ZlcikiLz4KICA8cGF0aCBkPSJNMjcgMzRoMTJjNiAwIDkgMyAxMSA4IDItNSA1LTggMTEtOGgxMnYzMEg2MWMtNiAwLTkgMi0xMSA1LTItMy01LTUtMTEtNUgyN3pNNTAgNDJ2MjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iNS41IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
+      "accent": "#178569",
+      "moduleVersion": "1.0.0",
+      "developers": [
+        "Doorham"
+      ],
+      "minimumToolboxVersion": "0.32.30",
+      "package": "packages/codex-skill-center/1.0.0.zip",
+      "sha256": "f9d0af5d1e88ded908b8e0d28918d9260e7883507cf5832eb3e084983380d17d",
+      "bytes": 15033457
     }
   ]
 }

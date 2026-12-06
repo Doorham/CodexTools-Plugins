@@ -274,6 +274,18 @@
         "source/helpers/wetype-awesun-bridge/v2/Win32.cs": "bafae30151536b115d0e310923b1689bd2a4fa2634297afce1ae64cd220a78f6",
         "SOURCE-HANDOFF.json": "390babd6e72f641ae229cf89a3fcfbbd0446515651a767da29491930845a8b90"
       }
+    },
+    {
+      "id": "codex-skill-center",
+      "version": "1.0.0",
+      "files": {
+        "DEVLOG.md": "ecd2f49822354ec93b5d7a2befbb65163fc4dc2ad63f3a15c9c817df53bb3ec3",
+        "README.md": "6f49dfeacc2b5cce72289eb776ed58e08295e072ea63f4558175c0c660573af0",
+        "artwork/ARTWORK.json": "57cf287cc19b1f6241d31a660476b0fb925a16d1a26c5d0544841c8788ef6c81",
+        "artwork/icon.svg": "47a78e46607fdcead25c8d907fc0cf64553facf82e4f768270022f6bc38496f5",
+        "bin/SkillCenter.exe": "9bb3cee9723dad4ab792ed776b7b9f17c8db0c5b196dedd9ee04bad91bc67b1f",
+        "plugin.json": "56d5a0a705b8a371d418cd2437c87356a8c445576476918dc82e0a5d49bf61f6"
+      }
     }
   ]
 }
