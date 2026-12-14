@@ -7,7 +7,7 @@ Codex 工具箱安装版的公共插件库。维护署名：Codex、Althy、Door
 <!-- /toolbox:host -->
 
 <!-- toolbox:plugins -->
-Skill 中心 1.1.0 最低需要工具箱 0.32.30，UDB 1.5.3 最低需要 0.32.30。满足要求时从「本机 → 更新插件」升级，新插件在「插件中心」安装。安装奥山 Skill 需要 Codex、Git for Windows 和 GitHub 网络。
+Skill 中心 1.1.0 最低需要工具箱 0.32.30，UDB 1.6.0 最低需要 0.32.30。满足要求时从「本机 → 更新插件」升级，新插件在「插件中心」安装。安装奥山 Skill 需要 Codex、Git for Windows 和 GitHub 网络。
 <!-- /toolbox:plugins -->
 
 从「插件中心」安装新插件，从「本机 → 更新插件」升级。下载插件需要能访问 raw.githubusercontent.com，无需自行配置 Python 或登录 GitHub。通过 Skill 中心安装奥山 Skill 另需 Codex 和 Git for Windows。
@@ -21,7 +21,7 @@ Skill 中心 1.1.0 最低需要工具箱 0.32.30，UDB 1.5.3 最低需要 0.32.3
 | Codex 对话 timeout 修复 | 1.1.3 | [ZIP](packages/codex-system-proxy/1.1.3.zip) |
 | Everything 路径排除 | 1.7.5 | [ZIP](packages/everything-exclusions/1.7.5.zip) |
 | 软件安装检查 | 1.5.14 | [ZIP](packages/software-environment-checker/1.5.14.zip) |
-| UpdreamBridge 图片与视频 | 1.5.3 | [ZIP](packages/updream-bridge/1.5.3.zip) |
+| UpdreamBridge 图片与视频 | 1.6.0 | [ZIP](packages/updream-bridge/1.6.0.zip) |
 | Updream 剪贴板清理 | 1.0.7 | [ZIP](packages/updream-clipboard-cleaner/1.0.7.zip) |
 | Skill 中心 | 1.1.0 | [ZIP](packages/codex-skill-center/1.1.0.zip) |
 | 微信语音监听板 | 2.1.1 | [ZIP](packages/wetype-awesun-bridge/2.1.1.zip) |
@@ -35,6 +35,10 @@ Skill 中心 1.1.0 最低需要工具箱 0.32.30，UDB 1.5.3 最低需要 0.32.3
 维护时从独立的公共分发目录按白名单重新生成包，先测试，再原子提交目录及对应包。已有版本包保持不可变；内容变化应先提升插件版本。package-files.json 记录每个原始公开文件的 SHA256；这些是已有发布包的原件，不声称本轮重新构建了所有插件。
 
 自有项目沿用既有 Apache-2.0 许可；环境工具内的 Microsoft Fluent Emoji 许可见各包的 bin/THIRD-PARTY-NOTICES.md。[CodexPlugins](https://github.com/Doorham/CodexPlugins)现为正式安装版下载入口；旧散装源码仅保留在[历史分支](https://github.com/Doorham/CodexPlugins/tree/legacy/scattered-toolbox)，不作为当前安装方式，也不代表当前二进制对应源码。
+
+## [updream-bridge 1.6.0](RELEASES/updream-bridge-1.6.0.md)
+
+新增 HappyWan（也可写 Happy One），支持标准版和 Prime。可用文生、图生、首尾帧、全能参考、视频编辑和续写，支持 480P、720P、1080P 及 MP4、MOV。续写可选 2–45 秒，编辑时长由平台决定。保留已有模型、登录与任务记录。工具箱 0.32.30 及以上只需更新插件。六种模式已通过本机预检，未进行付费生成。
 
 ## [codex-skill-center 1.1.0](RELEASES/codex-skill-center-1.1.0.md)
 

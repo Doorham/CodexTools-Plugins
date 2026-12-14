@@ -143,12 +143,12 @@
     {
       "id": "updream-bridge",
       "name": "UpdreamBridge 图片与视频",
-      "description": "画境 2.6 专业版与极速版，支持最多 16 张参考图。按系列名自动选择已接入的最新版；保留香蕉 Pro 和指定旧版。",
+      "description": "新增 HappyWan 视频，支持标准版和 Prime，可文生、图生、首尾帧、全能参考、编辑和续写。画境 2.6 专业版与极速版，支持最多 16 张参考图。按系列名自动选择已接入的最新版；保留香蕉 Pro 和指定旧版。",
       "category": "图像工具",
       "icon": "▧",
       "iconImage": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiB2aWV3Qm94PSIwIDAgMTAwIDEwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIj4KICA8dGl0bGUgaWQ9InRpdGxlIj5VcGRyZWFtQnJpZGdlIOWbvueJh+eUn+aIkDwvdGl0bGU+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJhY2tncm91bmQiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjRTU2RUFEIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0I3NDI5MSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMDAiIHJ4PSIyMyIgZmlsbD0idXJsKCNiYWNrZ3JvdW5kKSIvPgogIDxyZWN0IHg9IjIwIiB5PSIyNSIgd2lkdGg9IjYwIiBoZWlnaHQ9IjUyIiByeD0iMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iNi41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8Y2lyY2xlIGN4PSIzNyIgY3k9IjQyIiByPSI2IiBmaWxsPSJ3aGl0ZSIvPgogIDxwYXRoIGQ9Im0yMiA2NyAxNy0xMyAxMyAxMCAxMi0xOCAxNSAyMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSI2LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L3N2Zz4K",
       "accent": "#4653dd",
-      "moduleVersion": "1.5.3",
+      "moduleVersion": "1.6.0",
       "developers": [
         "Doorham",
         "Althy",
@@ -156,9 +156,9 @@
         "Codex"
       ],
       "minimumToolboxVersion": "0.32.30",
-      "package": "packages/updream-bridge/1.5.3.zip",
-      "sha256": "f3bde8f5a4da56b28bb70adb9288e5ea707ea61cfcb53f0d2b7608029247f38d",
-      "bytes": 11578902
+      "package": "packages/updream-bridge/1.6.0.zip",
+      "sha256": "1e04a5ae0da56b40902b40a7fa443416585d01e0d3f2c1afd6344f3e64ba2dcb",
+      "bytes": 11581939
     },
     {
       "id": "updream-clipboard-cleaner",
