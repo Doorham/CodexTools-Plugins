@@ -284,7 +284,8 @@
         "artwork/ARTWORK.json": "57cf287cc19b1f6241d31a660476b0fb925a16d1a26c5d0544841c8788ef6c81",
         "artwork/icon.svg": "47a78e46607fdcead25c8d907fc0cf64553facf82e4f768270022f6bc38496f5",
         "bin/SkillCenter.exe": "9bb3cee9723dad4ab792ed776b7b9f17c8db0c5b196dedd9ee04bad91bc67b1f",
-        "plugin.json": "56d5a0a705b8a371d418cd2437c87356a8c445576476918dc82e0a5d49bf61f6"
+        "plugin.json": "56d5a0a705b8a371d418cd2437c87356a8c445576476918dc82e0a5d49bf61f6",
+        "LICENSE": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6"
       }
     }
   ]

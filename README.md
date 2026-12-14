@@ -1,11 +1,16 @@
 # CodexTools Plugins
 
-Codex 工具箱安装版的公共插件库。维护署名：Codex、Althy。
+Codex 工具箱安装版的公共插件库。维护署名：Codex、Althy、Doorham。
 
-工具箱安装或更新：[CodexTools 0.32.30 Setup](https://github.com/Doorham/CodexPlugins/releases/tag/toolbox-v0.32.30)。UDB 最新为1.5.3，已使用工具箱0.32.30或更新版本时只更新插件；更早版本需先完成一次架构迁移。
+<!-- toolbox:host -->
+[工具箱 0.32.33 Setup](https://github.com/Doorham/CodexPlugins/releases/tag/toolbox-v0.32.33) · [最新安装版](https://github.com/Doorham/CodexPlugins/releases/latest)
+<!-- /toolbox:host -->
 
+<!-- toolbox:plugins -->
+Skill 中心 1.0.0 和 UDB 1.5.3 最低需要工具箱 0.32.30。满足要求时可直接更新插件。更早版本请先运行 Setup。其他插件按各自目录条目的最低版本安装。
+<!-- /toolbox:plugins -->
 
-使用[当前正式安装版工具箱](https://github.com/Doorham/CodexPlugins/releases/latest)。UDB 1.5.3最低需要工具箱0.32.30，已满足时无需更新本体；各插件最低版本以目录条目为准。打开“插件中心”即可自动下载、解压并安装插件；“本机 → 更新插件”检查已安装插件，通常不必手动处理本页ZIP。无需安装Git、配置Python或登录GitHub，网络需能访问raw.githubusercontent.com。
+从「插件中心」安装新插件，从「本机 → 更新插件」升级。下载插件需要能访问 raw.githubusercontent.com，无需自行配置 Python 或登录 GitHub。通过 Skill 中心安装奥山 Skill 另需 Codex 和 Git for Windows。
 
 | 插件 | 版本 | 下载 |
 | --- | --- | --- |
@@ -30,6 +35,10 @@ Codex 工具箱安装版的公共插件库。维护署名：Codex、Althy。
 维护时从独立的公共分发目录按白名单重新生成包，先测试，再原子提交目录及对应包。已有版本包保持不可变；内容变化应先提升插件版本。package-files.json 记录每个原始公开文件的 SHA256；这些是已有发布包的原件，不声称本轮重新构建了所有插件。
 
 自有项目沿用既有 Apache-2.0 许可；环境工具内的 Microsoft Fluent Emoji 许可见各包的 bin/THIRD-PARTY-NOTICES.md。[CodexPlugins](https://github.com/Doorham/CodexPlugins)现为正式安装版下载入口；旧散装源码仅保留在[历史分支](https://github.com/Doorham/CodexPlugins/tree/legacy/scattered-toolbox)，不作为当前安装方式，也不代表当前二进制对应源码。
+
+## 2026-12-07 更新
+
+- [Skill 中心 1.0.0](RELEASES/2026-12-07-codex-skill-center-1.0.0.md) 从工具箱独立，可单独安装和更新。
 
 ## 2026-12-04 更新
 
