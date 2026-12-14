@@ -201,20 +201,20 @@
     {
       "id": "codex-skill-center",
       "name": "Skill 中心",
-      "description": "按名称和用途查找 Skill，查看使用方法、安装和更新，支持本机卡片。",
+      "description": "自动发现本机与公区 Skill，按分类和用途搜索、收藏、查看原文与差异，支持在线包安装和更新。",
       "category": "开发环境",
       "icon": "▤",
       "iconImage": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiI+DQogIDx0aXRsZT5Ta2lsbCDkuK3lv4M8L3RpdGxlPg0KICA8ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImNvdmVyIiB4MT0iMCIgeTE9IjAiIHgyPSIxMDAiIHkyPSIxMDAiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMxNzg1NjkiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMyNTREOTEiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4NCiAgPHJlY3Qgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMDAiIHJ4PSIyMyIgZmlsbD0idXJsKCNjb3ZlcikiLz4NCiAgPHBhdGggZD0iTTI3IDM0aDEyYzYgMCA5IDMgMTEgOCAyLTUgNS04IDExLThoMTJ2MzBINjFjLTYgMC05IDItMTEgNS0yLTMtNS01LTExLTVIMjd6TTUwIDQydjI2IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjUuNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQo8L3N2Zz4NCg==",
       "accent": "#178569",
-      "moduleVersion": "1.1.0",
+      "moduleVersion": "1.2.0",
       "developers": [
         "Doorham",
         "Althy"
       ],
       "minimumToolboxVersion": "0.32.30",
-      "package": "packages/codex-skill-center/1.1.0.zip",
-      "sha256": "d29151b8bb1149c6e20ba8ef717f84262a834e16832f81f01a7ca8dd675efbef",
-      "bytes": 15057094
+      "package": "packages/codex-skill-center/1.2.0.zip",
+      "sha256": "cc8c3592606ba4e7e4539b23db9a038e32be17ecd81554a46efbd06c74a06cfb",
+      "bytes": 15336470
     }
   ]
 }

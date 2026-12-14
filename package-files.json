@@ -277,15 +277,15 @@
     },
     {
       "id": "codex-skill-center",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "files": {
-        "DEVLOG.md": "05c747198ebb67bcf5ded2ecee12106745d885122a9a66be7975d63bfcee20ef",
+        "DEVLOG.md": "041de7699442c2fa63012ad5c5345e5ddb389e8dedb1869f111e4770148610a2",
         "LICENSE": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6",
-        "README.md": "6a3616343de9236387b554d08e1b54652acdcb75e3e77dcb985697c8947b65c6",
-        "artwork/ARTWORK.json": "e020c9ea7f06b5bdf166770b97882797b91cd95ddd4771af73c6262eacfa3cd9",
+        "README.md": "90f06440365f6c101da1a50ec5124428460b24b6c590079a88721b93853f0764",
+        "artwork/ARTWORK.json": "f6349f5508bbafba6b55ac5a23b23688804b2e710d1b722842b44cdec775a0fa",
         "artwork/icon.svg": "eae7dfb7f2a189a65481cd877183a0d4fed8b3bfb0d6292517839badf3dab80d",
-        "bin/SkillCenter.exe": "8a0855aaf99476c963174262b8c2f29ead70b7ccdb8844e5a47f51575d64d2b2",
-        "plugin.json": "a0a2e3d64dee1b5c6464811709d171732e556deed90ffa089d955f967fa8f645"
+        "bin/SkillCenter.exe": "aa2338ff6cebc042e5124b262634f6db49bc84a60cc81e541e6591b03c4d6170",
+        "plugin.json": "e6a20d7b012ce1784a655379311399aa28974f760eaf3f5830fc1cb89c6d86b4"
       }
     }
   ]
