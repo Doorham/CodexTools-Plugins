@@ -25,6 +25,7 @@ Skill 中心 1.3.2 最低需要工具箱 0.32.30，UDB 1.6.0 最低需要 0.32.3
 | Updream 剪贴板清理 | 1.0.7 | [ZIP](packages/updream-clipboard-cleaner/1.0.7.zip) |
 | Skill 中心 | 1.3.2 | [ZIP](packages/codex-skill-center/1.3.2.zip) |
 | 微信语音监听板 | 2.1.1 | [ZIP](packages/wetype-awesun-bridge/2.1.1.zip) |
+| AutoKeyboaard 循环按键 | 1.0.0 | 在「插件中心」安装 |
 
 同一插件在公司源与 GitHub 同时存在时只显示一项，采用较新版本，同版本优先公司源。已装同版或更高版本不会重复下载或降级。更新沿用原有启停、声音、自启与本机设置保留流程。
 

@@ -287,6 +287,18 @@
         "bin/SkillCenter.exe": "bd3a5df24562f970e5dbce4869ce24c489b2368a579bf6e5af31f31bacb2be38",
         "plugin.json": "e77f72204c83b0d7e99e69d90bc68ccf3532962856f6ba52fd074f297cbcfe59"
       }
+    },
+    {
+      "id": "autokeyboaard",
+      "version": "1.0.0",
+      "files": {
+        "bin/AutoKeyboaard.exe": "205209bd03dcfb435ecb23f9772a35f01e5245b895ab481624950480a6d4e1b8",
+        "licenses/dotnet-runtime-LICENSE.txt": "d7a68596ab69b06f51ca278a6545148e4269a9381c26d597c13df5d88e08cf5b",
+        "licenses/dotnet-runtime-THIRD-PARTY-NOTICES.txt": "b60b2912da28eaa6518593c9e2efb5334ee062d3c42e80d8fdfa806b3dc52977",
+        "licenses/dotnet-windowsdesktop-LICENSE.txt": "a89886665765362eb77e0f8e26602c924520041d1711b2eedc136434fe4d01ab",
+        "plugin.json": "27e3c3104033381d9626bcd77c0a2fca361000fd9aed9a4482ba22cbf656b40a",
+        "README.md": "e0c31ee3153b5865dc3fe463a8cd1f20a2f29440fb4c56c8f5c1304c8e739c2e"
+      }
     }
   ]
 }
