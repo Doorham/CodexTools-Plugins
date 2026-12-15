@@ -290,10 +290,10 @@
     },
     {
       "id": "autokeyboaard",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "files": {
-        "bin/AutoKeyboaard.exe": "b08bfd3e4508c34c578a011009e40869fd5f3696a20eaae0ae36a803c6895266",
-        "plugin.json": "d259634bf30da19581e89b4dbb55bd2fd407b9c98708e65d8265d752d0a3c7b8",
+        "bin/AutoKeyboaard.exe": "4a79418f39acdcd909bce366aeb083525f662ac0e628a6fa5db05fd6ae15e1b6",
+        "plugin.json": "714d82865133b6d435b09f41903d6fa378a43f0f0a1935293a10b7bcc0c9a110",
         "README.md": "f0109d542f05f84bf429de7c307c0210383302800b1773aa49147c2402b09cd6"
       }
     }

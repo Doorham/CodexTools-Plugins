@@ -223,14 +223,14 @@
       "category": "效率工具",
       "icon": "⌨",
       "accent": "#0F6CBD",
-      "moduleVersion": "1.0.2",
+      "moduleVersion": "1.0.3",
       "developers": [
         "Codex"
       ],
       "minimumToolboxVersion": "0.32.30",
-      "package": "packages/autokeyboaard/1.0.2.zip",
-      "bytes": 89650,
-      "sha256": "423b96dae3cf6829814f2baa134e02562900c56c6a20167f4bc6310ccfae34b1"
+      "package": "packages/autokeyboaard/1.0.3.zip",
+      "bytes": 89582,
+      "sha256": "55dad7dca1c5ead90ac1bf8174d3e8e4d80ac6a90c258275fc54669e22c3862d"
     }
   ]
 }
