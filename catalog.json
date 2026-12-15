@@ -219,18 +219,18 @@
     {
       "id": "autokeyboaard",
       "name": "AutoKeyboaard 循环按键",
-      "description": "指定生效窗口，按顺序循环发送键盘、鼠标中键或侧键。窗口离开前台时暂停。",
+      "description": "指定生效窗口，按顺序循环发送键盘、鼠标中键或侧键。窗口离开前台时暂停。 需要 .NET 8 桌面运行时，可通过「Codex 环境补全」安装。",
       "category": "效率工具",
       "icon": "⌨",
       "accent": "#0F6CBD",
-      "moduleVersion": "1.0.0",
+      "moduleVersion": "1.0.1",
       "developers": [
         "Codex"
       ],
       "minimumToolboxVersion": "0.32.30",
-      "package": "packages/autokeyboaard/1.0.0.zip",
-      "bytes": 66266932,
-      "sha256": "466319b28ba5d71795ad9414ce77c76c6e9a9cf9fdf38b13be440cfea28ece70"
+      "package": "packages/autokeyboaard/1.0.1.zip",
+      "bytes": 89603,
+      "sha256": "e7de1ab36bba3fc88c8dbf8ba7495ac110df13e9ac6bbef776d59fb8808f24dc"
     }
   ]
 }

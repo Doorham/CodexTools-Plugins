@@ -290,14 +290,11 @@
     },
     {
       "id": "autokeyboaard",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "files": {
-        "bin/AutoKeyboaard.exe": "205209bd03dcfb435ecb23f9772a35f01e5245b895ab481624950480a6d4e1b8",
-        "licenses/dotnet-runtime-LICENSE.txt": "d7a68596ab69b06f51ca278a6545148e4269a9381c26d597c13df5d88e08cf5b",
-        "licenses/dotnet-runtime-THIRD-PARTY-NOTICES.txt": "b60b2912da28eaa6518593c9e2efb5334ee062d3c42e80d8fdfa806b3dc52977",
-        "licenses/dotnet-windowsdesktop-LICENSE.txt": "a89886665765362eb77e0f8e26602c924520041d1711b2eedc136434fe4d01ab",
-        "plugin.json": "27e3c3104033381d9626bcd77c0a2fca361000fd9aed9a4482ba22cbf656b40a",
-        "README.md": "e0c31ee3153b5865dc3fe463a8cd1f20a2f29440fb4c56c8f5c1304c8e739c2e"
+        "bin/AutoKeyboaard.exe": "ae0d0adfd31e37f413b6853c58b0ccf35ff905b1b52fb2e164512adc2e4e2fe1",
+        "plugin.json": "ad19c9ffcc570776a492e9b9b385a521fdb3d956e6939d2bc90b26fe23f20b21",
+        "README.md": "760c759dec343053528526e296f5e301183d72b69504531151920e7fd53e49ea"
       }
     }
   ]
