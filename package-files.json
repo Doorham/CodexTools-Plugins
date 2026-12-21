@@ -125,18 +125,18 @@
     },
     {
       "id": "updream-bridge",
-      "version": "1.7.0",
+      "version": "1.8.0",
       "files": {
-        "DEVLOG.md": "191045014a82aa4e68766671287e1e2cc29874d51897f724d3b3f15861bf9fb1",
+        "DEVLOG.md": "cab2ea210fe086927a1206f30080f6ede3f98734b59db77234087a575b461595",
         "LICENSE": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6",
-        "README.md": "d71d716cb146b2d75b90356bd9eda4b3998c60ad3c0c343fd6524721bf5935ae",
+        "README.md": "8ef65aa16e355c5671674ff6411048186766acfb0987620b58fe6fd6a7c42a90",
         "artwork/ARTWORK.json": "8f79337dc298a7c0bf80450172049327f10d04236ba69035ad19489baa0a7eb6",
         "artwork/icon.svg": "991d75325b0eee9a46f30e28d246453dcc2d9434c3e9a3557f04619457ad5e93",
-        "bin/MODEL-GUIDE.md": "902fba770a68336ab0bedabd4c14b2dfc58a09917780a9d7ba6e15a9bd614326",
+        "bin/MODEL-GUIDE.md": "a480ca6ae58017d4a75c09a9768761642b9232dbb3036186475a1cafb7abe7bb",
         "bin/PYTHON-LICENSE.txt": "935cf13e19f8c31b497d20b05d73623431a226b230c3599bc30fa3348979bc68",
         "bin/UpdreamBridgeConfig.exe": "c5e4a665e73c1cc006de8e076c6086cd0de22dcfd2d61bc402df195e05e40f5d",
-        "bin/UpdreamBridgeWorker.exe": "4eca4999667ebb7ddc039e1dbc7d7418cfe0a9ecfa3a7551faaa69e87eb723f2",
-        "bin/VIDEO-GUIDE.md": "77842536672311f42f72673e18cc88c24982b0d28409eccef79383ea3028314a",
+        "bin/UpdreamBridgeWorker.exe": "560fdd9a710190249a14c20ead5d9be6142bef795e2b0fb9310bdbf9c2bdfd38",
+        "bin/VIDEO-GUIDE.md": "6d1784961ca3df4d747e9f2cb8edc505423b3cea40e0cd7d0d191a8e4bd66379",
         "bin/_internal/VCRUNTIME140.dll": "052ad6a20d375957e82aa6a3c441ea548d89be0981516ca7eb306e063d5027f4",
         "bin/_internal/VCRUNTIME140_1.dll": "6a99bc0128e0c7d6cbbf615fcc26909565e17d4ca3451b97f8987f9c6acbc6c8",
         "bin/_internal/_asyncio.pyd": "13b374175108c266f4a5bdf907f990d0ccd5b486d0313856e08a60ba9bf856cf",
@@ -207,12 +207,12 @@
         "bin/guide-window.html": "b6d2c8ceeac1e2baf75b749e7594a264b88a8428c35b88deef378a0f3c821780",
         "bin/index.html": "978bb545d7367864493ef14ffeec2ebc2ad914313c7d40337aa03d175a823b79",
         "bin/model-catalog.json": "83b5b24119bd333a98ef85ef250ce6bf38da6e0e805e36931c2355c7423531af",
-        "bin/model-guide.html": "5874617446b067d0521a92e63221d7d7702d820e5acca8679c58c76c98f085e9",
+        "bin/model-guide.html": "f84998fe9aef080d6369a2157df25b95f364049039c9e609385a94567459181e",
         "bin/setup-guide.png": "6edb727f881190bbc3197196620a72a78b8cd5e5ea06948a279a69a72d2e56f4",
-        "bin/updream_gen.py": "9b9fc2e6bf807cf872d81467b6f04dc71de9c976eb52db8c8e43b221b57a056f",
-        "bin/updream_video.py": "5fd2c608232731240233165525be3bb57234d56d27bd47543ecd02cfffb2e81a",
+        "bin/updream_gen.py": "372a1c644781c6b31636cc8001566829c15113c4a91356203ccdb38259710c15",
+        "bin/updream_video.py": "5943ec1c4487a501e193224c9af8c8ee63ad1b0a48a1c28a04b719dbf38189a9",
         "bin/video-model-catalog.json": "a347e6607ed79e38f12d1634193452204ecee4a2f6caf71cef165a681abd667b",
-        "plugin.json": "bdc1b93d5ad2ff2fd276334d97bab447f20d90d7df3d6400ccbd7b1c45d70f3a"
+        "plugin.json": "283e93c952b8ead69a4756141f60dcfa6a1767abdfb8de7b29a6ffd90035ab96"
       }
     },
     {
